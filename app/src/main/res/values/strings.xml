@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HelloWorldAndroid</string>
+    <string name="hello_world">Привет, мир!</string>
+</resources>
